@@ -1,6 +1,6 @@
 param(
     [string]$Personas = "layla,malik,anna",
-    [string]$Model = "gemini:gemini-2.5-flash",
+    [string]$Model = "gemini:gemini-3.5-flash-lite",
     [string]$ApkPath = "C:\Users\AS\StudioProjects\streamy\build\app\outputs\flutter-apk\app-release.apk",
     [switch]$Demo,
     [switch]$SkipUpload
